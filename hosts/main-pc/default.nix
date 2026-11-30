@@ -24,8 +24,6 @@
     };
   };
 
-  services.tailscale.enable = true;
-
   nixpkgs.overlays = [
     (final: prev: {
       msitools = prev.msitools.overrideAttrs (_: {doCheck = false;});
