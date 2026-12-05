@@ -1,6 +1,5 @@
 {
   affinity-nix,
-  umbriel,
   pkgs,
   ...
 }: {
@@ -11,7 +10,6 @@
     ../../modules/nixos/optional/qemu
     ../../modules/nixos/optional/docker
     ../../modules/nixos/optional/secureboot
-    umbriel.nixosModules.default
     ./home/default.nix
   ];
 

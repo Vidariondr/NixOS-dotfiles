@@ -1,11 +1,10 @@
-{umbriel,...}: {
+{...}: {
   imports = [
     ./hardware-configuration.nix
     ../../modules/nixos/common
     ../../modules/nixos/client
     ../../modules/nixos/optional/qemu
     ../../modules/nixos/optional/secureboot
-    umbriel.nixosModules.default
     ./home/default.nix
   ];
 
