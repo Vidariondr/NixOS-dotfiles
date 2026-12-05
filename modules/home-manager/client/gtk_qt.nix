@@ -25,6 +25,6 @@
       package = pkgs.dracula-qt5-theme;
     };
     # QT attempts to blend in with the look and feel of GTK-based DEs
-    platformTheme.name = "gtk";
+    platformTheme.name = "gtk3";
   };
 }

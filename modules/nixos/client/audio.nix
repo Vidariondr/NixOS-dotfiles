@@ -1,5 +1,4 @@
-{ config, ... }:
-{
+{...}: {
   # Enable sound.
   # Enable ReaTimeKit, which hands out realtime scheduling priority
   # to user processes on demand.
@@ -9,6 +8,5 @@
     alsa.enable = true;
     alsa.support32Bit = true;
     pulse.enable = true;
-    jack.enable = true;
   };
 }
