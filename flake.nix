@@ -3,6 +3,10 @@
 
   inputs = {
     affinity-nix.url = "github:mrshmllow/affinity-nix";
+    cursor-clip = {
+      url = "github:Sirulex/cursor-clip/v1.1.0";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
     nixpkgs-unstable.url = "github:nixos/nixpkgs/nixpkgs-unstable";
     nixos-hardware.url = "github:nixos/nixos-hardware/master";

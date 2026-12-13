@@ -17,7 +17,7 @@ position = [2560, 0]
 vrr = "always"
 
 [general]
-autostart = ["swaybg -i /home/jakub/Pictures/wallpaper.jpg -m fit"]
+autostart = ["swaybg -i /home/jakub/Pictures/wallpaper.jpg -m fit", "lxqt-policykit-agent", "cursor-clip-daemon", "easyeffects --service-mode --hide-window"]
 
 [keybinds]
 "Mod+X" = { action = "spawn playerctl play-pause", allow_when_locked = true }

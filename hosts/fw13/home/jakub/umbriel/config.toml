@@ -4,7 +4,7 @@ files = [
 ]
 
 [general]
-autostart = ["swaybg -i /home/jakub/Pictures/wallpaper.jpg -m center"]
+autostart = ["swaybg -i /home/jakub/Pictures/wallpaper.jpg -m center", "lxqt-policykit-agent", "cursor-clip-daemon", "easyeffects --service-mode --hide-window"]
 
 [input.touchpad]
 tap = true

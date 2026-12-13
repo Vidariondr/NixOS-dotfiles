@@ -1,6 +1,7 @@
 {
   pkgs,
   pkgs-unstable,
+  inputs,
   ...
 }: {
   home.packages = [
@@ -35,7 +36,7 @@
     pkgs.rustdesk-flutter
     pkgs.grim
     pkgs.slurp
-    pkgs.cursor-clip
+    inputs.cursor-clip.packages.${pkgs.stdenv.hostPlatform.system}.default
   ];
   programs.mangohud = {
     enable = true;

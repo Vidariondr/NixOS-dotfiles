@@ -10,7 +10,6 @@ mode = "scrolling"
 gap = 8
 
 [general]
-autostart = ["gammastep", "lxqt-policykit-agent", "cursor-clip --daemon", "easyeffects --service-mode --hide-window", "nmapplet"]
 show_cheatsheet = false
 xwayland_native_resolution = true
 
@@ -41,7 +40,7 @@ default_position = { x = 20, y = 20, anchor = "bottom_right" }
 "Mod+Space"     = { action = "spawn rofi -show drun", repeat = false }
 "Super+Shift+L" = { action = "spawn swaylock", repeat = false }
 "Mod+L"         = { action = "spawn nwg-bar", repeat = false }
-"Mod+V"         = { action = "spawn cursor-clip-toggle", repeat = false }
+"Mod+V"         = { action = "spawn env -u GTK_THEME cursor-clip-toggle", repeat = false }
 "Mod+D"         = { action = "spawn vesktop", repeat = false }
 "Mod+T"         = { action = "spawn nemo", repeat = false }
 
