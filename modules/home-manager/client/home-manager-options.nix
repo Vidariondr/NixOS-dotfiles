@@ -5,7 +5,7 @@
 }: {
   home.sessionVariables = {
     VISUAL = lib.mkForce "mousepad"; # Setting GUI text editor
-    BROWSER = "floorp"; # Setting browser
+    BROWSER = "/var/lib/flatpak/exports/bin/one.ablaze.floorp"; # Setting browser (Floorp flatpak launcher)
     TERMINAL = "kitty"; # Setting terminal
 
     GDK_BACKEND = "wayland"; # Setting the GDK backend

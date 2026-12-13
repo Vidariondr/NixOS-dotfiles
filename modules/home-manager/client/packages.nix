@@ -9,7 +9,6 @@
     pkgs.element-desktop
     pkgs.file-roller
     pkgs.mpv
-    pkgs.floorp-bin
     pkgs.pavucontrol
     pkgs.rofi
     pkgs.mousepad
