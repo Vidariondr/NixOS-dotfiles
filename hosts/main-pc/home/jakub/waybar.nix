@@ -74,7 +74,8 @@
         };
 
         "temperature#cpu" = {
-          hwmon-path = "/sys/class/hwmon/hwmon2/temp1_input";
+          hwmon-path-abs = "/sys/devices/pci0000:00/0000:00:18.3/hwmon";
+          input-filename = "temp1_input";
           format = "{icon} {temperatureC}°C";
           format-icons = ["" ""];
           tooltip = false;
@@ -82,7 +83,8 @@
         };
 
         "temperature#gpu" = {
-          hwmon-path = "/sys/class/drm/card1/device/hwmon/hwmon0/temp1_input";
+          hwmon-path-abs = "/sys/class/drm/card1/device/hwmon";
+          input-filename = "temp1_input";
           format = "{icon} {temperatureC}°C";
           format-icons = ["" "" ""];
           tooltip = false;

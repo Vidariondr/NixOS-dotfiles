@@ -32,10 +32,10 @@
       notification-body-image-width = 180;
 
       timeout = 6;
-      timout-low = 3;
-      timout-critical = 0;
+      timeout-low = 3;
+      timeout-critical = 0;
       fit-to-screen = false;
-      keyboard-shortucts = false;
+      keyboard-shortcuts = false;
       image-visibility = "when-available";
       transition-time = 200;
       hide-on-clear = true;
@@ -49,6 +49,9 @@
       ];
 
       widget-config = {
+        notifications = {
+          vexpand = true;
+        };
         title = {
           text = "Notifications";
           clear-all-button = true;

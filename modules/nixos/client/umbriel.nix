@@ -7,8 +7,6 @@
     fi
   '';
   environment.systemPackages = with pkgs; [
-    xdg-desktop-portal-gtk
-    xdg-desktop-portal-gnome
     lxqt.lxqt-policykit
     xwayland
   ];

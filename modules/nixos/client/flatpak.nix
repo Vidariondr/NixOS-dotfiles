@@ -11,4 +11,9 @@
       onCalendar = "daily";
     };
   };
+
+  systemd.services.flatpak-managed-install-timer = {
+    wants = ["network-online.target"];
+    after = ["network-online.target"];
+  };
 }
