@@ -29,6 +29,8 @@
     affinity-nix.overlays.default
   ];
 
+  programs.gpu-screen-recorder.ui.enable = true;
+
   environment.systemPackages = [pkgs.affinity-v3 pkgs.claude-code];
 
   networking.networkmanager.insertNameservers = ["9.9.9.9" "1.1.1.1"];
