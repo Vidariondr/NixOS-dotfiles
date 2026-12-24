@@ -5,6 +5,7 @@
     ../../modules/nixos/client
     ../../modules/nixos/optional/qemu
     ../../modules/nixos/optional/secureboot
+    ../../modules/nixos/optional/docker
     ./home/default.nix
   ];
 
