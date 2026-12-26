@@ -1,6 +1,6 @@
 {...}: {
   imports = [
-    ./keyring.nix
+    ./ssh-agent.nix
     ./packages.nix
   ];
 }
