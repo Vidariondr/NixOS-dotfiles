@@ -8,5 +8,6 @@
     nvtopPackages.amd
     ffmpeg
     wireguard-tools
+    claude-code
   ];
 }
